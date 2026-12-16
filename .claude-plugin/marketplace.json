@@ -1,0 +1,20 @@
+{
+  "name": "vibetool-image-api",
+  "owner": {
+    "name": "Abu Sayed",
+    "url": "https://vibetool.org"
+  },
+  "plugins": [
+    {
+      "name": "vibetool-image-api",
+      "source": "./",
+      "description": "Agent skill and MCP server for the VibeTool AI Image Generator API: make images with your own plan and API key.",
+      "version": "1.0.0",
+      "category": "development",
+      "homepage": "https://app.vibetool.org/mcp"
+    }
+  ],
+  "metadata": {
+    "description": "Text-to-image API with many styles, three ratios and saved characters."
+  }
+}
