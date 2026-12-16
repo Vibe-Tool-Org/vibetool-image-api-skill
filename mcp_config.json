@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "vibetool-image": {
+      "serverUrl": "https://app.vibetool.org/mcp/image",
+      "headers": {
+        "Authorization": "Bearer ${VIBETOOL_API_KEY}"
+      },
+      "variables": [
+        {
+          "name": "VIBETOOL_API_KEY",
+          "title": "VibeTool AI Image Generator API key",
+          "description": "Your own key (starts with vt_). Stored by Antigravity, never sent anywhere except app.vibetool.org.",
+          "link": "https://app.vibetool.org/dashboard/ai-image-generator-api"
+        }
+      ]
+    }
+  }
+}

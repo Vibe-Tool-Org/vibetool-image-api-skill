@@ -1,0 +1,26 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "vibetool-image-api",
+  "displayName": "VibeTool AI Image Generator API",
+  "version": "1.0.0",
+  "description": "Agent skill and MCP server for the VibeTool AI Image Generator API: make images with your own plan and API key.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Check my image API plan and remaining quota",
+    "Generate a 16:9 hero image of a sunrise over a harbour",
+    "List my saved character blueprints"
+  ],
+  "author": {
+    "name": "VibeTool",
+    "url": "https://vibetool.org"
+  },
+  "homepage": "https://app.vibetool.org/mcp",
+  "repository": "https://github.com/Vibe-Tool-Org/vibetool-image-api-skill",
+  "license": "MIT",
+  "keywords": [
+    "image generation",
+    "ai images",
+    "mcp",
+    "api"
+  ]
+}
