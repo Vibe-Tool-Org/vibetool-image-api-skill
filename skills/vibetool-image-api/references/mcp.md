@@ -4,12 +4,10 @@ Address: `https://app.vibetool.org/mcp/image`. Plain HTTP POST, JSON-RPC, no ses
 
 ```bash
 # Claude Code
-claude mcp add --transport http vibetool-image https://app.vibetool.org/mcp/image --header "Authorization: Bearer $VIBETOOL_API_KEY"
+claude mcp add --transport http vibetool-image https://app.vibetool.org/mcp/image --header "Authorization: Bearer YOUR_VIBETOOL_API_KEY"
 ```
 
-Cursor (`~/.cursor/mcp.json`): `{"mcpServers":{"vibetool-image":{"url":"https://app.vibetool.org/mcp/image","headers":{"Authorization":"Bearer ${env:VIBETOOL_API_KEY}"}}}}`
-
-Codex (`~/.codex/config.toml`): `[mcp_servers.vibetool-image]` with `url = "https://app.vibetool.org/mcp/image"` and `bearer_token_env_var = "VIBETOOL_API_KEY"`.
+Cursor (`~/.cursor/mcp.json`): `{"mcpServers":{"vibetool-image":{"url":"https://app.vibetool.org/mcp/image","headers":{"Authorization":"Bearer YOUR_VIBETOOL_API_KEY"}}}}`
 
 The Claude Code plugin (`/plugin marketplace add Vibe-Tool-Org/vibetool-image-api-skill`, then `/plugin install vibetool-image-api@vibetool-image-api`) adds the skill and the connection and asks for the key once.
 

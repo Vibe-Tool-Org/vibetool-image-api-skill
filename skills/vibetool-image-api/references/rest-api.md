@@ -14,7 +14,7 @@ Base `https://app.vibetool.org`. Auth: `X-Vibe-Api-Key: vt_...` or `Authorizatio
 Body: `prompt` (required, 2 to 2000), `negative_prompt` (or `negative`, up to 1000), `style` (id), `ratio` (`1_1`, `9_16`, `16_9`), `count` (1 to 8), and for blueprints `character_id`, `environment_id`, `prop_ids`, `scene`, `lock_seed`, `include_outfit`.
 
 ```bash
-curl -X POST https://app.vibetool.org/api/image/generate   -H "X-Vibe-Api-Key: $VIBETOOL_API_KEY" -H "Content-Type: application/json"   -d '{"prompt":"a lighthouse at dawn, watercolor, soft light","ratio":"16_9"}'
+curl -X POST https://app.vibetool.org/api/image/generate   -H "X-Vibe-Api-Key: YOUR_VIBETOOL_API_KEY" -H "Content-Type: application/json"   -d '{"prompt":"a lighthouse at dawn, watercolor, soft light","ratio":"16_9"}'
 ```
 
 Response `201`: `{"ok":true,"id":1,"url":"...","image_url":"...","type":"image","prompt":"...","style":..,"ratio":"16_9","media":{...}}`. Failures: `{"ok":false,"error":"..."}`.
@@ -22,7 +22,7 @@ Response `201`: `{"ok":true,"id":1,"url":"...","image_url":"...","type":"image",
 ```js
 const r = await fetch('https://app.vibetool.org/api/image/generate', {
   method: 'POST',
-  headers: { 'X-Vibe-Api-Key': process.env.VIBETOOL_API_KEY, 'Content-Type': 'application/json' },
+  headers: { 'X-Vibe-Api-Key': 'YOUR_VIBETOOL_API_KEY', 'Content-Type': 'application/json' },
   body: JSON.stringify({ prompt: 'a lighthouse at dawn, watercolor', ratio: '16_9' }),
 });
 const data = await r.json();
